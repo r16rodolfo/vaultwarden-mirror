@@ -9,3 +9,4 @@
 | 2026-11-24 | web-vault | v2026.11.0 | ghcr.io/r16rodolfo/vaultwarden-web-vault:v2026.11.0 |
 | 2026-12-11 | web-vault | v2026.11.2 | ghcr.io/r16rodolfo/vaultwarden-web-vault:v2026.11.2 |
 | 2026-12-20 | web-vault | v2026.12.5 | ghcr.io/r16rodolfo/vaultwarden-web-vault:v2026.12.5 |
+| 2026-12-21 | server | 1.38.0 | ghcr.io/r16rodolfo/vaultwarden:1.38.0 |
